@@ -2,11 +2,13 @@
 
 Motor de operação em Rust para o mini-índice (WIN), o mini-dólar (WDO) e o Bitcoin futuro (BIT) da B3, pela ProfitDLL da Nelogica. Recebe o mercado, executa as ordens do operador e protege a posição.
 
-**Comece por aqui:** [Apresentação](docs/APRESENTACAO.md) · [Arquitetura](docs/ARQUITETURA.md) · [Proteções e limites](docs/PROTECOES.md) · [Comandos](docs/COMANDOS.md) · [Instalar e rodar](docs/INSTALAR.md) · [Como é provado](docs/TESTES.md) · [Sinais](docs/SINAIS.md) · [Perguntas](docs/PERGUNTAS.md)
+**Comece por aqui:** [Apresentação](docs/APRESENTACAO.md) · [A história](docs/HISTORIA.md) · [Arquitetura](docs/ARQUITETURA.md) · [Proteções e limites](docs/PROTECOES.md) · [Comandos](docs/COMANDOS.md) · [Instalar e rodar](docs/INSTALAR.md) · [Como é provado](docs/TESTES.md) · [Sinais](docs/SINAIS.md) · [Perguntas](docs/PERGUNTAS.md)
 
 **Autoria e propriedade:** BYTETECH LTDA ([PROPRIEDADE.md](PROPRIEDADE.md)). **Licença:** [PolyForm Noncommercial 1.0.0](LICENSE.md).
 
 **Projeto independente.** Não é da Nelogica, não é aprovado por ela e não fornece a ProfitDLL. ProfitDLL, Profit e Nelogica são nomes dos seus donos.
+
+**[A história: o preço na tela tinha quinze minutos](docs/HISTORIA.md).** O atraso de 941 segundos, o código que deu errado, as rajadas, a latência medida e os nossos próprios erros.
 
 > **Risco.** Este programa manda ordens de verdade. Um erro dele, da DLL, da rede ou de quem o opera pode causar perda financeira, inclusive maior que o capital depositado. Ele vem sem garantia nenhuma e não é recomendação de investimento. Comece sempre pelo simulador, com `--so-olhar`.
 
