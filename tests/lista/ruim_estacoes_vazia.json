@@ -1,0 +1,15 @@
+{
+ "formato": 1,
+ "proximo": 4,
+ "estacoes": {},
+ "padrao": {
+  "rtrader": {
+   "versao": "1.3.0",
+   "sha256": "abababababababababababababababababababababababababababababababab"
+  },
+  "permanentes": {
+   "margem_contrato|BIT": "60",
+   "margem_contrato|WDO": "130"
+  }
+ }
+}

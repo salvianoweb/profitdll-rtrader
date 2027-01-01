@@ -1,0 +1,35 @@
+//! RTrader 1.3.3. O nucleo (`nucleo`, `mesa`, `gestao`, os sinais) nao faz entrada nem saida: por isso o que passa na fita
+//! gravada e' o que roda ao vivo.
+pub mod agenda;
+pub mod ajustes;
+pub mod atraso;
+pub mod ciclo;
+pub mod comandos;
+pub mod conta;
+pub mod corretora;
+pub mod dll;
+pub mod entrega;
+pub mod estacoes;
+pub mod estado;
+pub mod fita;
+pub mod gestao;
+pub mod historia;
+pub mod json;
+pub mod livros;
+pub mod mapa;
+pub mod mesa;
+pub mod motor;
+pub mod nucleo;
+pub mod ofertas;
+pub mod pasta;
+pub mod ponte;
+pub mod registro;
+pub mod relogio;
+pub mod rajada;
+pub mod retrato;
+pub mod sinais;
+pub mod slots;
+pub mod tipos;
+pub mod velocidade;
+pub mod vigia;
+pub mod vivo;

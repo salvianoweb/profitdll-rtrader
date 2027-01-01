@@ -1,0 +1,34 @@
+{
+ "formato": 1,
+ "proximo": 4,
+ "estacoes": {
+  "1": {
+   "nome": "Pessoa 1",
+   "maquina": "PC-UM",
+   "papel": "motor",
+   "publica_git": true,
+   "publica_base": true,
+   "news_bias": true,
+   "contas": {
+    "real": [
+     "1001",
+     90002
+    ],
+    "simulador": [
+     "2001",
+     90001
+    ],
+    "swing": [
+     "1001",
+     53
+    ]
+   }
+  }
+ },
+ "padrao": {
+  "rtrader": {
+   "versao": "1.3.0",
+   "sha256": "abababababababababababababababababababababababababababababababab"
+  }
+ }
+}

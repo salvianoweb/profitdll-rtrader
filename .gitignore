@@ -1,0 +1,4 @@
+target/
+dados/
+__pycache__/
+*.pyc

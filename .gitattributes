@@ -1,0 +1,4 @@
+# quem baixa recebe os arquivos como foram testados; as listas de teste valem byte a byte
+* text=auto eol=lf
+*.bat text eol=crlf
+tests/lista/** -text

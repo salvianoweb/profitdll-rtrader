@@ -1,0 +1,20 @@
+name: testes
+# sem segredo nenhum e so' com leitura: o codigo do pedido roda na maquina do GitHub, nunca numa que opera
+on:
+  pull_request:
+  push:
+    branches: [master]
+permissions:
+  contents: read
+jobs:
+  testes:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install 1.99.0-x86_64-pc-windows-gnu --profile minimal
+      - run: cargo +1.99.0-x86_64-pc-windows-gnu test --release --locked --features ensaio
+      - run: cargo +1.99.0-x86_64-pc-windows-gnu test --release --locked
+      - run: python ferramentas/mutar.py --conferir
